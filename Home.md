@@ -7,3 +7,6 @@ Backend for the computation and OpenHealth analysis is https://gdc.cancer.gov/de
 
 Jonas wrote this library to get it started
 https://github.com/mathbiol/gdc
+
+## Observable Notebooks
+* Jonas: https://beta.observablehq.com/@jonasalmeida/gdcfun.
