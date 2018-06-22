@@ -10,3 +10,4 @@ https://github.com/mathbiol/gdc
 
 ## Observable Notebooks
 * Jonas: https://beta.observablehq.com/@jonasalmeida/gdcfun.
+* Ray: https://beta.observablehq.com/@youdymoo/exploration-in-graphql
