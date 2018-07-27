@@ -9,5 +9,7 @@ GDC Explorer page: [pancreas](https://portal.gdc.cancer.gov/exploration?filters=
 3) what are the logistics of producing a figure such as the ones in gdc explorer or even one of the pan-cancer (all cancers, one gene) figs such as the paper below (where Richard is a co-author)
 
 ## References
+
 https://www.sciencedirect.com/science/article/pii/S1535610817302994
+
 fallback plan (if we get desperate: http://www.cbioportal.org/web_api.jsp)
